@@ -1,0 +1,85 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: rgb(44, 43, 43);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.todo-container {
+  width: 25rem;
+  background-color: rgb(236, 219, 30);
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.input-box > div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.input-box input {
+  width: 80%;
+  height: 4rem;
+  border-radius: 5px;
+  border: none;
+  margin-bottom: 10px;
+  outline: none;
+  text-align: center;
+  font-size: 22px;
+  color: red;
+  font-weight: 600;
+}
+
+.input-box button {
+  display: inline-block;
+  width: 18%;
+  padding: 20px 0;
+  border: none;
+  border-radius: 5px;
+  background-color: green;
+  color: white;
+  font-size: 1.3rem;
+}
+
+.todo-item-style {
+  margin-top: 1rem;
+  width: 100%;
+  background-color: green;
+  color: white;
+  padding: 10px;
+  border-radius: 5px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.fa-trash {
+  float: right;
+  cursor: pointer;
+  color: red;
+  transition: 0.1s;
+}
+
+.fa-trash:hover {
+  scale: 1.1;
+}
+
+.fa-trash:active {
+  scale: 0.9;
+  color: rgb(252, 47, 47);
+}
+
+.edit-hide {
+  display: none;
+}
+
+.edit-show {
+  display: block;
+}

@@ -10,7 +10,10 @@ function createTodoitem() {
   } else {
     //creating element to store todo
     let todoitem = document.createElement("div");
-    todoitem.innerHTML = `<span>${inputVal}</span> <span class="edit-hide"><input type="text"/><i  onclick="editTodo(event)" class="fa-solid fa-pen-to-square"></i></span><button onclick="edit_toggle(event)">Edit</button> <i onclick="delete_todo(event)" class="fa-solid fa-trash "></i>`;
+    todoitem.innerHTML = `<span>${inputVal}</span> <span class="edit-hide"><input type="text"/>
+    <i  onclick="editTodo(event)" class="fa-solid fa-pen-to-square"></i>
+    </span><button onclick="edit_toggle(event)">Edit</button>
+     <i onclick="delete_todo(event)" class="fa-solid fa-trash "></i>`;
 
     //adding class list to the element
 
